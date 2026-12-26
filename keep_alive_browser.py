@@ -3,6 +3,7 @@ import asyncio
 from playwright.async_api import async_playwright
 
 URLS = [
+    "https://evalgate-bwx8d5mfshftipqssteokj.streamlit.app/",
     "https://aryan-ask-the-repo." + "streamlit.app/",
     "https://promptwaves-2026-mmnpxmy64hjmavzwpqlzzs." + "streamlit.app/",
     "https://aryan-yt-analyzer-2026." + "streamlit.app/",

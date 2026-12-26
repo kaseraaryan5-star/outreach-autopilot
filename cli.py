@@ -15,6 +15,7 @@ from pathlib import Path
 DB_PATH = Path(__file__).parent / "outreach_crm.db"
 
 LIVE_ENDPOINTS = [
+    ("EvalGate Sandbox (Streamlit)", "https://evalgate-bwx8d5mfshftipqssteokj.streamlit.app/"),
     ("Portfolio (GitHub Pages)", "https://aryan-kasera-ai.netlify.app/"),
     ("Ask the Repo (Streamlit)", "https://aryan-ask-the-repo.streamlit.app/"),
     ("Signal Desk (Streamlit)", "https://promptwaves-2026-mmnpxmy64hjmavzwpqlzzs.streamlit.app/"),
